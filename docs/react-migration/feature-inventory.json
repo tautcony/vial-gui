@@ -1,0 +1,1948 @@
+{
+  "files": [
+    {
+      "classes": [
+        "AboutKeyboard"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 118,
+      "methods": [
+        "AboutKeyboard.want_min_vial_fw",
+        "AboutKeyboard.about_tap_dance",
+        "AboutKeyboard.about_combo",
+        "AboutKeyboard.about_key_override",
+        "AboutKeyboard.about_alt_repeat_key",
+        "AboutKeyboard.about_macro_delays",
+        "AboutKeyboard.about_macro_ext_keycodes",
+        "AboutKeyboard.about_qmk_settings",
+        "AboutKeyboard.about_feature",
+        "AboutKeyboard.__init__"
+      ],
+      "path": "src/main/python/about_keyboard.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "AnyKeycode"
+      ],
+      "domain": "shared",
+      "functions": [
+        "LCTL",
+        "LSFT",
+        "LALT",
+        "LGUI",
+        "RCTL",
+        "RSFT",
+        "RALT",
+        "RGUI",
+        "C_S",
+        "HYPR",
+        "MEH",
+        "LCAG",
+        "SGUI",
+        "LCA",
+        "LSA",
+        "LAG",
+        "RSA",
+        "RCS",
+        "LCG",
+        "RCG",
+        "LT",
+        "TO",
+        "MO",
+        "DF",
+        "TG",
+        "OSL",
+        "LM",
+        "OSM",
+        "TT",
+        "MT",
+        "TD",
+        "LCTL_T",
+        "RCTL_T",
+        "LSFT_T",
+        "RSFT_T",
+        "LALT_T",
+        "RALT_T",
+        "LGUI_T",
+        "RGUI_T",
+        "C_S_T",
+        "MEH_T",
+        "LCAG_T",
+        "RCAG_T",
+        "HYPR_T",
+        "SGUI_T",
+        "LCA_T",
+        "LSA_T",
+        "LAG_T",
+        "RSA_T",
+        "RCS_T",
+        "LCG_T",
+        "RCG_T"
+      ],
+      "line_count": 119,
+      "methods": [
+        "AnyKeycode.__init__",
+        "AnyKeycode.prepare_names",
+        "AnyKeycode.decode"
+      ],
+      "path": "src/main/python/any_keycode.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "AnyKeycodeDialog"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 56,
+      "methods": [
+        "AnyKeycodeDialog.__init__",
+        "AnyKeycodeDialog.on_change"
+      ],
+      "path": "src/main/python/any_keycode_dialog.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "AutorefreshLocker",
+        "Autorefresh"
+      ],
+      "domain": "autorefresh",
+      "functions": [],
+      "line_count": 88,
+      "methods": [
+        "AutorefreshLocker.__init__",
+        "AutorefreshLocker.__enter__",
+        "AutorefreshLocker.__exit__",
+        "Autorefresh.__init__",
+        "Autorefresh._lock",
+        "Autorefresh._unlock",
+        "Autorefresh.lock",
+        "Autorefresh.load_dummy",
+        "Autorefresh.sideload_via_json",
+        "Autorefresh.load_via_stack",
+        "Autorefresh.select_device",
+        "Autorefresh.on_devices_updated",
+        "Autorefresh.update"
+      ],
+      "path": "src/main/python/autorefresh/autorefresh.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "AutorefreshThread"
+      ],
+      "domain": "autorefresh",
+      "functions": [],
+      "line_count": 103,
+      "methods": [
+        "AutorefreshThread.__init__",
+        "AutorefreshThread.run",
+        "AutorefreshThread.lock",
+        "AutorefreshThread.unlock",
+        "AutorefreshThread.update",
+        "AutorefreshThread.load_dummy",
+        "AutorefreshThread.sideload_via_json",
+        "AutorefreshThread.load_via_stack",
+        "AutorefreshThread.set_device"
+      ],
+      "path": "src/main/python/autorefresh/autorefresh_thread.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "AutorefreshThreadWeb"
+      ],
+      "domain": "autorefresh",
+      "functions": [],
+      "line_count": 8,
+      "methods": [
+        "AutorefreshThreadWeb.start"
+      ],
+      "path": "src/main/python/autorefresh/autorefresh_thread_web.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "AutorefreshThreadWin"
+      ],
+      "domain": "autorefresh",
+      "functions": [
+        "device_changed"
+      ],
+      "line_count": 49,
+      "methods": [
+        "AutorefreshThreadWin.run"
+      ],
+      "path": "src/main/python/autorefresh/autorefresh_thread_win.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 19,
+      "methods": [],
+      "path": "src/main/python/constants.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "ModsUI",
+        "OptionsUI",
+        "AltRepeatKeyEntryUI",
+        "AltRepeatKey"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 217,
+      "methods": [
+        "ModsUI.__init__",
+        "ModsUI.load",
+        "ModsUI.save",
+        "ModsUI.on_change",
+        "OptionsUI.__init__",
+        "OptionsUI.on_change",
+        "OptionsUI.load",
+        "OptionsUI.save",
+        "AltRepeatKeyEntryUI.__init__",
+        "AltRepeatKeyEntryUI.populate_container",
+        "AltRepeatKeyEntryUI.widget",
+        "AltRepeatKeyEntryUI.load",
+        "AltRepeatKeyEntryUI.save",
+        "AltRepeatKeyEntryUI.on_change",
+        "AltRepeatKey.__init__",
+        "AltRepeatKey.rebuild_ui",
+        "AltRepeatKey.rebuild",
+        "AltRepeatKey.valid",
+        "AltRepeatKey.on_change"
+      ],
+      "path": "src/main/python/editor/alt_repeat_key.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "BasicEditor"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 25,
+      "methods": [
+        "BasicEditor.__init__",
+        "BasicEditor.valid",
+        "BasicEditor.rebuild",
+        "BasicEditor.on_container_clicked",
+        "BasicEditor.activate",
+        "BasicEditor.deactivate"
+      ],
+      "path": "src/main/python/editor/basic_editor.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "ComboEntryUI",
+        "Combos"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 114,
+      "methods": [
+        "ComboEntryUI.__init__",
+        "ComboEntryUI.populate_container",
+        "ComboEntryUI.widget",
+        "ComboEntryUI.load",
+        "ComboEntryUI.save",
+        "ComboEntryUI.on_key_changed",
+        "Combos.__init__",
+        "Combos.rebuild_ui",
+        "Combos.rebuild",
+        "Combos.valid",
+        "Combos.on_key_changed"
+      ],
+      "path": "src/main/python/editor/combos.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "FirmwareFlasher"
+      ],
+      "domain": "editor",
+      "functions": [
+        "send_retries",
+        "cmd_flash"
+      ],
+      "line_count": 302,
+      "methods": [
+        "FirmwareFlasher.__init__",
+        "FirmwareFlasher.rebuild",
+        "FirmwareFlasher.valid",
+        "FirmwareFlasher.find_device_with_uid",
+        "FirmwareFlasher.on_click_select_file",
+        "FirmwareFlasher.on_click_flash",
+        "FirmwareFlasher.on_log",
+        "FirmwareFlasher.on_progress",
+        "FirmwareFlasher.on_complete",
+        "FirmwareFlasher.on_error",
+        "FirmwareFlasher._on_log",
+        "FirmwareFlasher._on_progress",
+        "FirmwareFlasher._on_complete",
+        "FirmwareFlasher._on_error",
+        "FirmwareFlasher.log",
+        "FirmwareFlasher.lock_ui",
+        "FirmwareFlasher.unlock_ui"
+      ],
+      "path": "src/main/python/editor/firmware_flasher.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "ModsUI",
+        "OptionsUI",
+        "LayersUI",
+        "KeyOverrideEntryUI",
+        "KeyOverride"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 300,
+      "methods": [
+        "ModsUI.__init__",
+        "ModsUI.load",
+        "ModsUI.save",
+        "ModsUI.on_change",
+        "OptionsUI.__init__",
+        "OptionsUI.on_change",
+        "OptionsUI.load",
+        "OptionsUI.save",
+        "LayersUI.__init__",
+        "LayersUI.load",
+        "LayersUI.save",
+        "LayersUI.on_change",
+        "LayersUI.on_enable_all_layers",
+        "LayersUI.on_disable_all_layers",
+        "KeyOverrideEntryUI.__init__",
+        "KeyOverrideEntryUI.populate_container",
+        "KeyOverrideEntryUI.widget",
+        "KeyOverrideEntryUI.load",
+        "KeyOverrideEntryUI.save",
+        "KeyOverrideEntryUI.on_change",
+        "KeyOverride.__init__",
+        "KeyOverride.rebuild_ui",
+        "KeyOverride.rebuild",
+        "KeyOverride.valid",
+        "KeyOverride.on_change"
+      ],
+      "path": "src/main/python/editor/key_override.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "ClickableWidget",
+        "KeymapEditor"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 256,
+      "methods": [
+        "ClickableWidget.mousePressEvent",
+        "KeymapEditor.__init__",
+        "KeymapEditor.on_empty_space_clicked",
+        "KeymapEditor.on_keycode_changed",
+        "KeymapEditor.rebuild_layers",
+        "KeymapEditor.adjust_size",
+        "KeymapEditor.rebuild",
+        "KeymapEditor.valid",
+        "KeymapEditor.save_layout",
+        "KeymapEditor.restore_layout",
+        "KeymapEditor.on_any_keycode",
+        "KeymapEditor.on_dlg_finished",
+        "KeymapEditor.code_for_widget",
+        "KeymapEditor.refresh_layer_display",
+        "KeymapEditor.switch_layer",
+        "KeymapEditor.set_key",
+        "KeymapEditor.set_key_encoder",
+        "KeymapEditor.set_key_matrix",
+        "KeymapEditor.on_key_clicked",
+        "KeymapEditor.on_key_deselected",
+        "KeymapEditor.on_layout_changed",
+        "KeymapEditor.on_keymap_override"
+      ],
+      "path": "src/main/python/editor/keymap_editor.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "BooleanChoice",
+        "SelectChoice",
+        "LayoutEditor"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 171,
+      "methods": [
+        "BooleanChoice.__init__",
+        "BooleanChoice.delete",
+        "BooleanChoice.pack",
+        "BooleanChoice.unpack",
+        "BooleanChoice.change",
+        "BooleanChoice.on_checkbox",
+        "SelectChoice.__init__",
+        "SelectChoice.delete",
+        "SelectChoice.pack",
+        "SelectChoice.unpack",
+        "SelectChoice.change",
+        "SelectChoice.on_selection",
+        "LayoutEditor.__init__",
+        "LayoutEditor.update_preview",
+        "LayoutEditor.rebuild",
+        "LayoutEditor.valid",
+        "LayoutEditor.pack",
+        "LayoutEditor.unpack",
+        "LayoutEditor.get_choice",
+        "LayoutEditor.on_changed"
+      ],
+      "path": "src/main/python/editor/layout_editor.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "MacroRecorder"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 182,
+      "methods": [
+        "MacroRecorder.__init__",
+        "MacroRecorder.valid",
+        "MacroRecorder.rebuild",
+        "MacroRecorder.update_tab_titles",
+        "MacroRecorder.on_record",
+        "MacroRecorder.on_tab_stop",
+        "MacroRecorder.on_stop",
+        "MacroRecorder.on_keystroke",
+        "MacroRecorder.on_change",
+        "MacroRecorder.serialize",
+        "MacroRecorder.deserialize",
+        "MacroRecorder.on_revert",
+        "MacroRecorder.on_save"
+      ],
+      "path": "src/main/python/editor/macro_recorder.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "MatrixTest"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 155,
+      "methods": [
+        "MatrixTest.__init__",
+        "MatrixTest.rebuild",
+        "MatrixTest.valid",
+        "MatrixTest.reset_keyboard_widget",
+        "MatrixTest.matrix_poller",
+        "MatrixTest.unlock",
+        "MatrixTest.activate",
+        "MatrixTest.deactivate"
+      ],
+      "path": "src/main/python/editor/matrix_test.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "GenericOption",
+        "BooleanOption",
+        "IntegerOption",
+        "QmkSettings"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 272,
+      "methods": [
+        "GenericOption.__init__",
+        "GenericOption.reload",
+        "GenericOption.delete",
+        "GenericOption.on_change",
+        "BooleanOption.__init__",
+        "BooleanOption.reload",
+        "BooleanOption.value",
+        "BooleanOption.delete",
+        "IntegerOption.__init__",
+        "IntegerOption.reload",
+        "IntegerOption.value",
+        "IntegerOption.delete",
+        "QmkSettings.__init__",
+        "QmkSettings.populate_tab",
+        "QmkSettings.recreate_gui",
+        "QmkSettings.reload_settings",
+        "QmkSettings.on_change",
+        "QmkSettings.rebuild",
+        "QmkSettings.prepare_settings",
+        "QmkSettings.save_settings",
+        "QmkSettings.reset_settings",
+        "QmkSettings.valid",
+        "QmkSettings.initialize",
+        "QmkSettings.is_qsid_supported",
+        "QmkSettings.qsid_serialize",
+        "QmkSettings.qsid_deserialize"
+      ],
+      "path": "src/main/python/editor/qmk_settings.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "QmkRgblightEffect",
+        "VialRGBEffect",
+        "BasicHandler",
+        "QmkRgblightHandler",
+        "QmkBacklightHandler",
+        "VialRGBHandler",
+        "RGBConfigurator"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 448,
+      "methods": [
+        "QmkRgblightEffect.__init__",
+        "VialRGBEffect.__init__",
+        "BasicHandler.__init__",
+        "BasicHandler.set_device",
+        "BasicHandler.show",
+        "BasicHandler.hide",
+        "BasicHandler.block_signals",
+        "BasicHandler.unblock_signals",
+        "BasicHandler.update_from_keyboard",
+        "BasicHandler.valid",
+        "QmkRgblightHandler.__init__",
+        "QmkRgblightHandler.update_from_keyboard",
+        "QmkRgblightHandler.valid",
+        "QmkRgblightHandler.on_underglow_brightness_changed",
+        "QmkRgblightHandler.on_underglow_effect_changed",
+        "QmkRgblightHandler.on_underglow_color",
+        "QmkRgblightHandler.on_underglow_color_finished",
+        "QmkRgblightHandler.current_color",
+        "QmkBacklightHandler.__init__",
+        "QmkBacklightHandler.update_from_keyboard",
+        "QmkBacklightHandler.valid",
+        "QmkBacklightHandler.on_backlight_brightness_changed",
+        "QmkBacklightHandler.on_backlight_breathing_changed",
+        "VialRGBHandler.__init__",
+        "VialRGBHandler.on_rgb_brightness_changed",
+        "VialRGBHandler.on_rgb_speed_changed",
+        "VialRGBHandler.on_rgb_effect_changed",
+        "VialRGBHandler.on_rgb_color",
+        "VialRGBHandler.on_rgb_color_finished",
+        "VialRGBHandler.current_color",
+        "VialRGBHandler.rebuild_effects",
+        "VialRGBHandler.update_from_keyboard",
+        "VialRGBHandler.valid",
+        "RGBConfigurator.__init__",
+        "RGBConfigurator.on_save",
+        "RGBConfigurator.valid",
+        "RGBConfigurator.block_signals",
+        "RGBConfigurator.unblock_signals",
+        "RGBConfigurator.update_from_keyboard",
+        "RGBConfigurator.rebuild"
+      ],
+      "path": "src/main/python/editor/rgb_configurator.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "TapDanceEntryUI",
+        "TapDance"
+      ],
+      "domain": "editor",
+      "functions": [],
+      "line_count": 176,
+      "methods": [
+        "TapDanceEntryUI.__init__",
+        "TapDanceEntryUI.populate_container",
+        "TapDanceEntryUI.widget",
+        "TapDanceEntryUI.load",
+        "TapDanceEntryUI.save",
+        "TapDanceEntryUI.on_key_changed",
+        "TapDanceEntryUI.on_timing_changed",
+        "TapDance.__init__",
+        "TapDance.rebuild_ui",
+        "TapDance.reload_ui",
+        "TapDance.on_save",
+        "TapDance.on_revert",
+        "TapDance.rebuild",
+        "TapDance.valid",
+        "TapDance.on_key_changed",
+        "TapDance.update_modified_state",
+        "TapDance.on_timing_changed"
+      ],
+      "path": "src/main/python/editor/tap_dance.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 52,
+      "methods": [],
+      "path": "src/main/python/hidproxy.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "Keycode"
+      ],
+      "domain": "keycodes",
+      "functions": [
+        "recreate_keycodes",
+        "create_user_keycodes",
+        "create_custom_user_keycodes",
+        "create_midi_keycodes",
+        "recreate_keyboard_keycodes"
+      ],
+      "line_count": 934,
+      "methods": [
+        "Keycode.__init__",
+        "Keycode.find",
+        "Keycode.find_outer_keycode",
+        "Keycode.find_inner_keycode",
+        "Keycode.find_by_recorder_alias",
+        "Keycode.find_by_qmk_id",
+        "Keycode.is_mask",
+        "Keycode.is_basic",
+        "Keycode.label",
+        "Keycode.tooltip",
+        "Keycode.serialize",
+        "Keycode.deserialize",
+        "Keycode.normalize",
+        "Keycode.resolve",
+        "Keycode.is_supported_by"
+      ],
+      "path": "src/main/python/keycodes/keycodes.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "keycodes_v5"
+      ],
+      "domain": "keycodes",
+      "functions": [],
+      "line_count": 616,
+      "methods": [],
+      "path": "src/main/python/keycodes/keycodes_v5.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "keycodes_v6"
+      ],
+      "domain": "keycodes",
+      "functions": [],
+      "line_count": 613,
+      "methods": [],
+      "path": "src/main/python/keycodes/keycodes_v6.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 20,
+      "methods": [],
+      "path": "src/main/python/keymap/brazilian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 27,
+      "methods": [],
+      "path": "src/main/python/keymap/canadian_csa.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 22,
+      "methods": [],
+      "path": "src/main/python/keymap/colemak.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 27,
+      "methods": [],
+      "path": "src/main/python/keymap/colemak_dh_ansi.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 28,
+      "methods": [],
+      "path": "src/main/python/keymap/colemak_dh_iso.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 25,
+      "methods": [],
+      "path": "src/main/python/keymap/colemak_dh_matrix.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 58,
+      "methods": [],
+      "path": "src/main/python/keymap/croatian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 47,
+      "methods": [],
+      "path": "src/main/python/keymap/danish.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 40,
+      "methods": [],
+      "path": "src/main/python/keymap/dvorak.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 75,
+      "methods": [],
+      "path": "src/main/python/keymap/eurkey.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 112,
+      "methods": [],
+      "path": "src/main/python/keymap/french.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 26,
+      "methods": [],
+      "path": "src/main/python/keymap/german.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 46,
+      "methods": [],
+      "path": "src/main/python/keymap/hebrew.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 47,
+      "methods": [],
+      "path": "src/main/python/keymap/hungarian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 47,
+      "methods": [],
+      "path": "src/main/python/keymap/italian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 19,
+      "methods": [],
+      "path": "src/main/python/keymap/japanese.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 23,
+      "methods": [],
+      "path": "src/main/python/keymap/latam.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 47,
+      "methods": [],
+      "path": "src/main/python/keymap/norwegian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 39,
+      "methods": [],
+      "path": "src/main/python/keymap/polish.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 27,
+      "methods": [],
+      "path": "src/main/python/keymap/portuguese.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 45,
+      "methods": [],
+      "path": "src/main/python/keymap/russian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 58,
+      "methods": [],
+      "path": "src/main/python/keymap/slovak.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 78,
+      "methods": [],
+      "path": "src/main/python/keymap/spanish.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 48,
+      "methods": [],
+      "path": "src/main/python/keymap/swedish.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 26,
+      "methods": [],
+      "path": "src/main/python/keymap/swedish_swerty.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 51,
+      "methods": [],
+      "path": "src/main/python/keymap/swiss.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 31,
+      "methods": [],
+      "path": "src/main/python/keymap/turkish.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 9,
+      "methods": [],
+      "path": "src/main/python/keymap/uk.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 47,
+      "methods": [],
+      "path": "src/main/python/keymap/ukrainian.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "keymap",
+      "functions": [],
+      "line_count": 72,
+      "methods": [],
+      "path": "src/main/python/keymap/us_international.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 77,
+      "methods": [],
+      "path": "src/main/python/keymaps.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "KeyDefaults",
+        "Key",
+        "KeyboardMetadata",
+        "Keyboard",
+        "Cluster",
+        "Serial"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 211,
+      "methods": [
+        "KeyDefaults.__init__",
+        "Key.__init__",
+        "KeyboardMetadata.__init__",
+        "Keyboard.__init__",
+        "Cluster.__init__",
+        "Serial.reorderLabelsIn",
+        "Serial.deserializeError",
+        "Serial.deserialize"
+      ],
+      "path": "src/main/python/kle_serial.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "shared",
+      "functions": [
+        "key_cb",
+        "linux_keystroke_recorder"
+      ],
+      "line_count": 23,
+      "methods": [],
+      "path": "src/main/python/linux_keystroke_recorder.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "BasicAction",
+        "ActionText",
+        "ActionSequence",
+        "ActionDown",
+        "ActionUp",
+        "ActionTap",
+        "ActionDelay"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 160,
+      "methods": [
+        "BasicAction.save",
+        "BasicAction.restore",
+        "BasicAction.__eq__",
+        "ActionText.__init__",
+        "ActionText.serialize",
+        "ActionText.save",
+        "ActionText.restore",
+        "ActionText.__eq__",
+        "ActionText.__repr__",
+        "ActionSequence.__init__",
+        "ActionSequence.serialize_prefix",
+        "ActionSequence.serialize",
+        "ActionSequence.save",
+        "ActionSequence.restore",
+        "ActionSequence.__eq__",
+        "ActionSequence.__repr__",
+        "ActionDown.serialize_prefix",
+        "ActionUp.serialize_prefix",
+        "ActionTap.serialize_prefix",
+        "ActionDelay.__init__",
+        "ActionDelay.serialize",
+        "ActionDelay.save",
+        "ActionDelay.restore",
+        "ActionDelay.__eq__"
+      ],
+      "path": "src/main/python/macro/macro_action.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "DeletableKeyWidget",
+        "BasicActionUI",
+        "ActionTextUI",
+        "ActionSequenceUI",
+        "ActionDownUI",
+        "ActionUpUI",
+        "ActionTapUI",
+        "ActionDelayUI"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 201,
+      "methods": [
+        "DeletableKeyWidget.__init__",
+        "DeletableKeyWidget.keyReleaseEvent",
+        "BasicActionUI.__init__",
+        "BasicActionUI.set_keycode_filter",
+        "ActionTextUI.__init__",
+        "ActionTextUI.insert",
+        "ActionTextUI.remove",
+        "ActionTextUI.delete",
+        "ActionTextUI.on_change",
+        "ActionSequenceUI.__init__",
+        "ActionSequenceUI.set_keycode_filter",
+        "ActionSequenceUI.recreate_sequence",
+        "ActionSequenceUI.insert",
+        "ActionSequenceUI.remove",
+        "ActionSequenceUI.delete",
+        "ActionSequenceUI.on_add",
+        "ActionSequenceUI.on_change",
+        "ActionDelayUI.__init__",
+        "ActionDelayUI.insert",
+        "ActionDelayUI.remove",
+        "ActionDelayUI.delete",
+        "ActionDelayUI.on_change"
+      ],
+      "path": "src/main/python/macro/macro_action_ui.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "BasicKey",
+        "BasicKeycode",
+        "KeyDown",
+        "KeyUp",
+        "KeyTap",
+        "KeyString"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 55,
+      "methods": [
+        "BasicKeycode.__init__",
+        "KeyDown.__repr__",
+        "KeyDown.__eq__",
+        "KeyUp.__repr__",
+        "KeyUp.__eq__",
+        "KeyTap.__repr__",
+        "KeyTap.__eq__",
+        "KeyString.__init__",
+        "KeyString.__repr__",
+        "KeyString.__eq__"
+      ],
+      "path": "src/main/python/macro/macro_key.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "MacroLine"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 95,
+      "methods": [
+        "MacroLine.__init__",
+        "MacroLine.insert",
+        "MacroLine.remove",
+        "MacroLine.delete",
+        "MacroLine.on_change_type",
+        "MacroLine.on_remove_clicked",
+        "MacroLine.on_move_up",
+        "MacroLine.on_move_down",
+        "MacroLine.on_change"
+      ],
+      "path": "src/main/python/macro/macro_line.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [],
+      "domain": "macro",
+      "functions": [
+        "remove_repeats",
+        "replace_with_tap",
+        "is_printable_tap",
+        "get_printable_char",
+        "replace_with_string",
+        "macro_optimize"
+      ],
+      "line_count": 64,
+      "methods": [],
+      "path": "src/main/python/macro/macro_optimizer.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "LinuxRecorder"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 70,
+      "methods": [
+        "LinuxRecorder.__init__",
+        "LinuxRecorder.start",
+        "LinuxRecorder.on_stop",
+        "LinuxRecorder.stop",
+        "LinuxRecorder.on_output"
+      ],
+      "path": "src/main/python/macro/macro_recorder_linux.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "WindowsRecorder"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 58,
+      "methods": [
+        "WindowsRecorder.__init__",
+        "WindowsRecorder.wrap_get_event_names",
+        "WindowsRecorder.on_stop",
+        "WindowsRecorder.start",
+        "WindowsRecorder.stop",
+        "WindowsRecorder.on_key"
+      ],
+      "path": "src/main/python/macro/macro_recorder_windows.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "MacroTab"
+      ],
+      "domain": "macro",
+      "functions": [],
+      "line_count": 175,
+      "methods": [
+        "MacroTab.__init__",
+        "MacroTab.add_action",
+        "MacroTab.on_add",
+        "MacroTab.on_remove",
+        "MacroTab.clear",
+        "MacroTab.on_move",
+        "MacroTab.on_text_window",
+        "MacroTab.on_dlg_finished",
+        "MacroTab.on_change",
+        "MacroTab.on_tap_enter",
+        "MacroTab.pre_record",
+        "MacroTab.post_record",
+        "MacroTab.actions"
+      ],
+      "path": "src/main/python/macro/macro_tab.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "UncaughtHook",
+        "VialApplicationContext"
+      ],
+      "domain": "application-shell",
+      "functions": [
+        "show_exception_box"
+      ],
+      "line_count": 86,
+      "methods": [
+        "UncaughtHook.__init__",
+        "UncaughtHook.exception_hook",
+        "VialApplicationContext.app"
+      ],
+      "path": "src/main/python/main.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "MainWindow"
+      ],
+      "domain": "application-shell",
+      "functions": [],
+      "line_count": 468,
+      "methods": [
+        "MainWindow.__init__",
+        "MainWindow.init_menu",
+        "MainWindow.on_layout_loaded",
+        "MainWindow.on_layout_load",
+        "MainWindow.on_layout_save",
+        "MainWindow.on_click_refresh",
+        "MainWindow.on_devices_updated",
+        "MainWindow.on_device_selected",
+        "MainWindow.rebuild",
+        "MainWindow.refresh_tabs",
+        "MainWindow.load_via_stack_json",
+        "MainWindow.on_sideload_json",
+        "MainWindow.on_load_dummy",
+        "MainWindow.lock_ui",
+        "MainWindow.unlock_ui",
+        "MainWindow.unlock_keyboard",
+        "MainWindow.lock_keyboard",
+        "MainWindow.reboot_to_bootloader",
+        "MainWindow.change_keyboard_layout",
+        "MainWindow.get_theme",
+        "MainWindow.set_theme",
+        "MainWindow.on_tab_changed",
+        "MainWindow.about_vial",
+        "MainWindow.about_keyboard",
+        "MainWindow.closeEvent"
+      ],
+      "path": "src/main/python/main_window.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "AltRepeatKeyOptions",
+        "AltRepeatKeyEntry",
+        "ProtocolAltRepeatKey"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 101,
+      "methods": [
+        "AltRepeatKeyOptions.__init__",
+        "AltRepeatKeyOptions.serialize",
+        "AltRepeatKeyOptions.__repr__",
+        "AltRepeatKeyEntry.__init__",
+        "AltRepeatKeyEntry.serialize",
+        "AltRepeatKeyEntry.__repr__",
+        "AltRepeatKeyEntry.__eq__",
+        "AltRepeatKeyEntry.save",
+        "AltRepeatKeyEntry.restore",
+        "ProtocolAltRepeatKey.reload_alt_repeat_key",
+        "ProtocolAltRepeatKey.alt_repeat_key_get",
+        "ProtocolAltRepeatKey.alt_repeat_key_set",
+        "ProtocolAltRepeatKey.save_alt_repeat_key",
+        "ProtocolAltRepeatKey.restore_alt_repeat_key"
+      ],
+      "path": "src/main/python/protocol/alt_repeat_key.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "BaseProtocol"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 28,
+      "methods": [
+        "BaseProtocol._retrieve_dynamic_entries"
+      ],
+      "path": "src/main/python/protocol/base_protocol.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "ProtocolCombo"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 47,
+      "methods": [
+        "ProtocolCombo.reload_combo",
+        "ProtocolCombo.combo_get",
+        "ProtocolCombo.combo_set",
+        "ProtocolCombo.save_combo",
+        "ProtocolCombo.restore_combo"
+      ],
+      "path": "src/main/python/protocol/combo.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 68,
+      "methods": [],
+      "path": "src/main/python/protocol/constants.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "DummyKeyboard"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 108,
+      "methods": [
+        "DummyKeyboard.__init__",
+        "DummyKeyboard.reload_layers",
+        "DummyKeyboard.reload_keymap",
+        "DummyKeyboard.reload_macros_early",
+        "DummyKeyboard.reload_macros_late",
+        "DummyKeyboard.set_key",
+        "DummyKeyboard.set_encoder",
+        "DummyKeyboard.set_layout_options",
+        "DummyKeyboard.set_macro",
+        "DummyKeyboard.reset",
+        "DummyKeyboard.get_uid",
+        "DummyKeyboard.get_unlock_status",
+        "DummyKeyboard.get_unlock_in_progress",
+        "DummyKeyboard.get_unlock_keys",
+        "DummyKeyboard.unlock_start",
+        "DummyKeyboard.unlock_poll",
+        "DummyKeyboard.lock",
+        "DummyKeyboard.reload_via_protocol",
+        "DummyKeyboard.reload_persistent_rgb",
+        "DummyKeyboard.reload_rgb"
+      ],
+      "path": "src/main/python/protocol/dummy_keyboard.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "ProtocolDynamic"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 47,
+      "methods": [
+        "ProtocolDynamic.reload_dynamic"
+      ],
+      "path": "src/main/python/protocol/dynamic.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "KeyOverrideOptions",
+        "KeyOverrideEntry",
+        "ProtocolKeyOverride"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 114,
+      "methods": [
+        "KeyOverrideOptions.__init__",
+        "KeyOverrideOptions.serialize",
+        "KeyOverrideOptions.__repr__",
+        "KeyOverrideEntry.__init__",
+        "KeyOverrideEntry.serialize",
+        "KeyOverrideEntry.__repr__",
+        "KeyOverrideEntry.__eq__",
+        "KeyOverrideEntry.save",
+        "KeyOverrideEntry.restore",
+        "ProtocolKeyOverride.reload_key_override",
+        "ProtocolKeyOverride.key_override_get",
+        "ProtocolKeyOverride.key_override_set",
+        "ProtocolKeyOverride.save_key_override",
+        "ProtocolKeyOverride.restore_key_override"
+      ],
+      "path": "src/main/python/protocol/key_override.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "ProtocolError",
+        "Keyboard"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 543,
+      "methods": [
+        "Keyboard.__init__",
+        "Keyboard.reload",
+        "Keyboard.reload_layers",
+        "Keyboard.reload_via_protocol",
+        "Keyboard.check_protocol_version",
+        "Keyboard.reload_layout",
+        "Keyboard.reload_keymap",
+        "Keyboard.reload_persistent_rgb",
+        "Keyboard.reload_rgb",
+        "Keyboard.reload_settings",
+        "Keyboard.set_key",
+        "Keyboard.set_encoder",
+        "Keyboard.set_layout_options",
+        "Keyboard.set_qmk_rgblight_brightness",
+        "Keyboard.set_qmk_rgblight_effect",
+        "Keyboard.set_qmk_rgblight_effect_speed",
+        "Keyboard.set_qmk_rgblight_color",
+        "Keyboard.set_qmk_backlight_brightness",
+        "Keyboard.set_qmk_backlight_effect",
+        "Keyboard.save_rgb",
+        "Keyboard.save_layout",
+        "Keyboard.restore_layout",
+        "Keyboard.reset",
+        "Keyboard.get_uid",
+        "Keyboard.get_unlock_status",
+        "Keyboard.get_unlock_in_progress",
+        "Keyboard.get_unlock_keys",
+        "Keyboard.unlock_start",
+        "Keyboard.unlock_poll",
+        "Keyboard.lock",
+        "Keyboard.matrix_poll",
+        "Keyboard.qmk_settings_set",
+        "Keyboard.qmk_settings_reset",
+        "Keyboard._vialrgb_set_mode",
+        "Keyboard.set_vialrgb_brightness",
+        "Keyboard.set_vialrgb_speed",
+        "Keyboard.set_vialrgb_mode",
+        "Keyboard.set_vialrgb_color"
+      ],
+      "path": "src/main/python/protocol/keyboard_comm.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "ProtocolMacro"
+      ],
+      "domain": "protocol",
+      "functions": [
+        "macro_deserialize_v1",
+        "macro_deserialize_v2"
+      ],
+      "line_count": 242,
+      "methods": [
+        "ProtocolMacro.reload_macros_early",
+        "ProtocolMacro.reload_macros_late",
+        "ProtocolMacro.reload_macros",
+        "ProtocolMacro.set_macro",
+        "ProtocolMacro.save_macro",
+        "ProtocolMacro.restore_macros",
+        "ProtocolMacro.macro_serialize",
+        "ProtocolMacro.macro_deserialize",
+        "ProtocolMacro.macros_serialize",
+        "ProtocolMacro.macros_deserialize"
+      ],
+      "path": "src/main/python/protocol/macro.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "ProtocolTapDance"
+      ],
+      "domain": "protocol",
+      "functions": [],
+      "line_count": 47,
+      "methods": [
+        "ProtocolTapDance.reload_tap_dance",
+        "ProtocolTapDance.tap_dance_get",
+        "ProtocolTapDance.tap_dance_set",
+        "ProtocolTapDance.save_tap_dance",
+        "ProtocolTapDance.restore_tap_dance"
+      ],
+      "path": "src/main/python/protocol/tap_dance.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "AlternativeDisplay",
+        "Tab",
+        "SimpleTab",
+        "FilteredTabbedKeycodes",
+        "TabbedKeycodes"
+      ],
+      "domain": "shared",
+      "functions": [
+        "keycode_filter_any",
+        "keycode_filter_masked"
+      ],
+      "line_count": 285,
+      "methods": [
+        "AlternativeDisplay.__init__",
+        "AlternativeDisplay.recreate_buttons",
+        "AlternativeDisplay.relabel_buttons",
+        "AlternativeDisplay.required_width",
+        "AlternativeDisplay.has_buttons",
+        "Tab.__init__",
+        "Tab.recreate_buttons",
+        "Tab.relabel_buttons",
+        "Tab.has_buttons",
+        "Tab.select_alternative",
+        "Tab.resizeEvent",
+        "SimpleTab.__init__",
+        "FilteredTabbedKeycodes.__init__",
+        "FilteredTabbedKeycodes.on_keycode_changed",
+        "FilteredTabbedKeycodes.recreate_keycode_buttons",
+        "FilteredTabbedKeycodes.on_keymap_override",
+        "TabbedKeycodes.__init__",
+        "TabbedKeycodes.set_tray",
+        "TabbedKeycodes.open_tray",
+        "TabbedKeycodes.close_tray",
+        "TabbedKeycodes.make_tray",
+        "TabbedKeycodes.on_tray_keycode_changed",
+        "TabbedKeycodes.on_tray_anykey",
+        "TabbedKeycodes.recreate_keycode_buttons",
+        "TabbedKeycodes.set_keycode_filter"
+      ],
+      "path": "src/main/python/tabbed_keycodes.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 1,
+      "methods": [],
+      "path": "src/main/python/test/__init__.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "VirtualKeyboard",
+        "MockDevice",
+        "FakeAppctx"
+      ],
+      "domain": "shared",
+      "functions": [
+        "mock_enumerate",
+        "prepare",
+        "test_gui_startup",
+        "test_about_keyboard",
+        "test_key_change",
+        "test_keymap_zoom",
+        "find_key_btn",
+        "test_layer_switch",
+        "test_combos",
+        "test_tap_dance"
+      ],
+      "line_count": 607,
+      "methods": [
+        "VirtualKeyboard.__init__",
+        "VirtualKeyboard.get_keymap_buffer",
+        "VirtualKeyboard.vial_cmd_dynamic",
+        "VirtualKeyboard.vial_cmd",
+        "VirtualKeyboard.process",
+        "MockDevice.open_path",
+        "MockDevice.close",
+        "MockDevice.write",
+        "MockDevice.read",
+        "FakeAppctx.get_resource"
+      ],
+      "path": "src/main/python/test/test_gui.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "SimulatedDevice",
+        "TestKeyboard"
+      ],
+      "domain": "shared",
+      "functions": [
+        "s"
+      ],
+      "line_count": 197,
+      "methods": [
+        "SimulatedDevice.__init__",
+        "SimulatedDevice.expect",
+        "SimulatedDevice.expect_via_protocol",
+        "SimulatedDevice.expect_keyboard_id",
+        "SimulatedDevice.expect_layout",
+        "SimulatedDevice.expect_layers",
+        "SimulatedDevice.expect_keymap",
+        "SimulatedDevice.expect_encoders",
+        "SimulatedDevice.sim_send",
+        "SimulatedDevice.finish",
+        "TestKeyboard.prepare_keyboard",
+        "TestKeyboard.test_keyboard_layout",
+        "TestKeyboard.test_set_key",
+        "TestKeyboard.test_set_key_twice",
+        "TestKeyboard.test_layout_save_restore",
+        "TestKeyboard.test_encoder_simple",
+        "TestKeyboard.test_encoder_change"
+      ],
+      "path": "src/main/python/test/test_keyboard.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "FakeKeyboard",
+        "TestKeycode"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 44,
+      "methods": [
+        "FakeKeyboard.__init__",
+        "TestKeycode._test_serialize_protocol",
+        "TestKeycode.test_serialize_v5",
+        "TestKeycode.test_serialize_v6"
+      ],
+      "path": "src/main/python/test/test_keycode.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "TestMacro"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 142,
+      "methods": [
+        "TestMacro.test_remove_repeats",
+        "TestMacro.test_replace_tap",
+        "TestMacro.test_replace_string",
+        "TestMacro.test_serialize_v1",
+        "TestMacro.test_deserialize_v1",
+        "TestMacro.test_serialize_v2",
+        "TestMacro.test_deserialize_v2",
+        "TestMacro.test_save",
+        "TestMacro.test_restore",
+        "TestMacro.test_twobyte_keycodes",
+        "TestMacro.test_twobyte_with_zeroes"
+      ],
+      "path": "src/main/python/test/test_macro.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "TextboxWindow"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 120,
+      "methods": [
+        "TextboxWindow.__init__",
+        "TextboxWindow.on_apply",
+        "TextboxWindow.on_cancel",
+        "TextboxWindow.on_select_all",
+        "TextboxWindow.on_copy",
+        "TextboxWindow.on_paste",
+        "TextboxWindow.on_export",
+        "TextboxWindow.on_import",
+        "TextboxWindow.getText",
+        "TextboxWindow.keyPressEvent",
+        "TextboxWindow.keyReleaseEvent"
+      ],
+      "path": "src/main/python/textbox_window.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "Theme"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 262,
+      "methods": [
+        "Theme.set_theme",
+        "Theme.get_theme",
+        "Theme.mask_light_factor"
+      ],
+      "path": "src/main/python/themes.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "Unlocker"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 130,
+      "methods": [
+        "Unlocker.__init__",
+        "Unlocker.update_reference",
+        "Unlocker.unlock_poller",
+        "Unlocker.perform_unlock",
+        "Unlocker.on_dialog_finished",
+        "Unlocker.unlock",
+        "Unlocker.keyPressEvent"
+      ],
+      "path": "src/main/python/unlocker.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "KeycodeDisplay"
+      ],
+      "domain": "shared",
+      "functions": [
+        "hid_send",
+        "is_rawhid",
+        "find_vial_devices",
+        "chunks",
+        "pad_for_vibl",
+        "init_logger",
+        "make_scrollable"
+      ],
+      "line_count": 239,
+      "methods": [
+        "KeycodeDisplay.get_label",
+        "KeycodeDisplay.code_is_overriden",
+        "KeycodeDisplay.display_keycode",
+        "KeycodeDisplay.set_keymap_override",
+        "KeycodeDisplay.notify_keymap_override",
+        "KeycodeDisplay.unregister_keymap_override",
+        "KeycodeDisplay.relabel_buttons"
+      ],
+      "path": "src/main/python/util.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "VialDevice",
+        "VialKeyboard",
+        "VialBootloader",
+        "VialDummyKeyboard"
+      ],
+      "domain": "shared",
+      "functions": [],
+      "line_count": 106,
+      "methods": [
+        "VialDevice.__init__",
+        "VialDevice.open",
+        "VialDevice.send",
+        "VialDevice.recv",
+        "VialDevice.close",
+        "VialKeyboard.__init__",
+        "VialKeyboard.open",
+        "VialKeyboard.title",
+        "VialKeyboard.get_uid",
+        "VialBootloader.title",
+        "VialBootloader.get_uid",
+        "VialDummyKeyboard.__init__",
+        "VialDummyKeyboard.open",
+        "VialDummyKeyboard.title",
+        "VialDummyKeyboard.raise_usb_send",
+        "VialDummyKeyboard.close"
+      ],
+      "path": "src/main/python/vial_device.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "UncaughtHook"
+      ],
+      "domain": "application-shell",
+      "functions": [
+        "show_exception_box",
+        "web_get_resource",
+        "main"
+      ],
+      "line_count": 76,
+      "methods": [
+        "UncaughtHook.__init__",
+        "UncaughtHook.exception_hook"
+      ],
+      "path": "src/main/python/webmain.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "CheckBoxNoPadding"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 10,
+      "methods": [
+        "CheckBoxNoPadding.__init__"
+      ],
+      "path": "src/main/python/widgets/checkbox_no_padding.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "ClickableLabel"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 15,
+      "methods": [
+        "ClickableLabel.__init__",
+        "ClickableLabel.mousePressEvent"
+      ],
+      "path": "src/main/python/widgets/clickable_label.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "DisplayKeyboard"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 44,
+      "methods": [
+        "DisplayKeyboard.__init__",
+        "DisplayKeyboard.relabel_buttons"
+      ],
+      "path": "src/main/python/widgets/display_keyboard.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 34,
+      "methods": [],
+      "path": "src/main/python/widgets/display_keyboard_defs.py",
+      "uses_pyqt": false
+    },
+    {
+      "classes": [
+        "EditorContainer"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 19,
+      "methods": [
+        "EditorContainer.__init__",
+        "EditorContainer.mousePressEvent"
+      ],
+      "path": "src/main/python/widgets/editor_container.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "FlowLayout"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 132,
+      "methods": [
+        "FlowLayout.__init__",
+        "FlowLayout.__del__",
+        "FlowLayout.addItem",
+        "FlowLayout.count",
+        "FlowLayout.itemAt",
+        "FlowLayout.takeAt",
+        "FlowLayout.expandingDirections",
+        "FlowLayout.hasHeightForWidth",
+        "FlowLayout.heightForWidth",
+        "FlowLayout.setGeometry",
+        "FlowLayout.sizeHint",
+        "FlowLayout.minimumSize",
+        "FlowLayout.doLayout"
+      ],
+      "path": "src/main/python/widgets/flowlayout.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "KeyWidget"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 101,
+      "methods": [
+        "KeyWidget.__init__",
+        "KeyWidget.delete",
+        "KeyWidget.deleteLater",
+        "KeyWidget.mousePressEvent",
+        "KeyWidget.mouseReleaseEvent",
+        "KeyWidget.on_keycode_changed",
+        "KeyWidget.on_anykey",
+        "KeyWidget.on_dlg_finished",
+        "KeyWidget.update_display",
+        "KeyWidget.set_keycode",
+        "KeyWidget.set_keycode_filter",
+        "KeyWidget.on_keymap_override"
+      ],
+      "path": "src/main/python/widgets/key_widget.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "KeyWidget",
+        "EncoderWidget",
+        "KeyboardWidget"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 545,
+      "methods": [
+        "KeyWidget.__init__",
+        "KeyWidget.update_position",
+        "KeyWidget.calculate_bbox",
+        "KeyWidget.calculate_background_draw_path",
+        "KeyWidget.calculate_foreground_draw_path",
+        "KeyWidget.calculate_extra_draw_path",
+        "KeyWidget.setText",
+        "KeyWidget.setMaskText",
+        "KeyWidget.setToolTip",
+        "KeyWidget.setActive",
+        "KeyWidget.setOn",
+        "KeyWidget.setPressed",
+        "KeyWidget.setColor",
+        "KeyWidget.setMaskColor",
+        "KeyWidget.__repr__",
+        "EncoderWidget.calculate_background_draw_path",
+        "EncoderWidget.calculate_foreground_draw_path",
+        "EncoderWidget.calculate_extra_draw_path",
+        "EncoderWidget.__repr__",
+        "KeyboardWidget.__init__",
+        "KeyboardWidget.set_keys",
+        "KeyboardWidget.add_keys",
+        "KeyboardWidget.place_widgets",
+        "KeyboardWidget.update_layout",
+        "KeyboardWidget.paintEvent",
+        "KeyboardWidget.minimumSizeHint",
+        "KeyboardWidget.hit_test",
+        "KeyboardWidget.mousePressEvent",
+        "KeyboardWidget.resizeEvent",
+        "KeyboardWidget.select_next",
+        "KeyboardWidget.deselect",
+        "KeyboardWidget.event",
+        "KeyboardWidget.set_enabled",
+        "KeyboardWidget.set_scale",
+        "KeyboardWidget.get_scale"
+      ],
+      "path": "src/main/python/widgets/keyboard_widget.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "SquareButton"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 46,
+      "methods": [
+        "SquareButton.__init__",
+        "SquareButton.setRelSize",
+        "SquareButton.setWordWrap",
+        "SquareButton.sizeHint",
+        "SquareButton.setText"
+      ],
+      "path": "src/main/python/widgets/square_button.py",
+      "uses_pyqt": true
+    },
+    {
+      "classes": [
+        "TabWidgetWithKeycodes"
+      ],
+      "domain": "widgets",
+      "functions": [],
+      "line_count": 18,
+      "methods": [
+        "TabWidgetWithKeycodes.__init__",
+        "TabWidgetWithKeycodes.mouseReleaseEvent",
+        "TabWidgetWithKeycodes.on_changed"
+      ],
+      "path": "src/main/python/widgets/tab_widget_keycodes.py",
+      "uses_pyqt": true
+    }
+  ],
+  "repo": "vial-gui",
+  "source_root": "src/main/python"
+}

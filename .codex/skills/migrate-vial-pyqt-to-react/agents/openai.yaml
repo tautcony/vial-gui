@@ -1,0 +1,4 @@
+interface:
+  display_name: "Migrate Vial PyQt To React"
+  short_description: "React migration coverage guard"
+  default_prompt: "Migrate vial-gui from PyQt to React while preserving every existing feature. Start by generating the feature inventory and migration matrix, then port incrementally with parity tests."
