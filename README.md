@@ -19,19 +19,47 @@ Visit https://get.vial.today/ to download a binary release of Vial.
 
 #### Development
 
-Python 3.6 is recommended (3.6 is the latest version that is officially supported by `fbs`).
+Python 3.12 is used for the uv-managed development environment. The legacy release scripts still build with Python 3.6 because the free/PyPI version of `fbs` officially supports Python 3.5 and 3.6 only.
 
-Install dependencies:
-
-```
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
-
-To launch the application afterwards:
+Install dependencies with [uv](https://docs.astral.sh/uv/):
 
 ```
-source venv/bin/activate
-fbs run
+uv sync
+```
+
+To include the test dependencies:
+
+```
+uv sync --group test
+```
+
+To launch the application:
+
+```
+uv run python src/main/python/main.py
+```
+
+The fbs development runner is also available:
+
+```
+uv run fbs run
+```
+
+To run the test suite:
+
+```
+uv run --group test pytest -v src/main/python/test
+```
+
+If uv cannot find Python 3.12 automatically, install or point it at a local interpreter first:
+
+```
+uv python install 3.12
+uv sync --python 3.12
+```
+
+To install the legacy fbs build dependencies:
+
+```
+uv sync --group legacy-build
 ```

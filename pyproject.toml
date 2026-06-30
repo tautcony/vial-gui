@@ -1,0 +1,38 @@
+[project]
+name = "vial-gui"
+version = "0.7.5"
+description = "Cross-platform GUI for configuring Vial-compatible keyboards."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "altgraph==0.17",
+    "certifi",
+    "fbs==0.9.0",
+    "future==0.18.2",
+    "hidapi>=0.14.0,<1",
+    "keyboard==0.13.5",
+    "macholib==1.14",
+    "pefile==2019.4.18",
+    "PyQt5==5.15.10",
+    "simpleeval @ https://github.com/danthedeckie/simpleeval/archive/41c99b8e224a7a0ae0ac59c773598fe79a4470db.zip",
+    "pywin32>=306,<400; sys_platform == 'win32'",
+]
+
+[dependency-groups]
+test = [
+    "pytest==7.0.1",
+    "pytest-qt==4.0.2",
+    "pytest-xvfb==2.0.0",
+]
+legacy-build = [
+    "PyInstaller==3.4",
+]
+
+[tool.uv]
+build-constraint-dependencies = [
+    "setuptools<58",
+]
+package = false
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+]
