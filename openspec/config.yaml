@@ -1,0 +1,22 @@
+schema: spec-driven
+
+context: |
+  Project: vial-gui, a PyQt5 desktop GUI for configuring Vial-compatible keyboards.
+  Migration goal: preserve current PyQt behavior while moving the renderer and UI code to React/TypeScript.
+  Required workflow: every implementation batch must be represented by an OpenSpec change before code is edited.
+  Migration ledger: docs/react-migration/migration-matrix.md is the audit source for source feature, target module, parity test, and status.
+  Inventory source: docs/react-migration/feature-inventory.json is generated from .codex/skills/migrate-vial-pyqt-to-react/scripts/inventory_pyqt.py.
+  Full parity assumption: React is the renderer; HID, firmware flashing, OS dialogs, privileged macro recording, bootloader operations, downloads, and cache/filesystem behavior require a native bridge. Browser-only React is reduced capability unless explicitly scoped.
+  Status rule: do not mark a migration matrix row tested unless an automated parity test passes or a documented manual hardware gate was performed.
+
+rules:
+  proposal:
+    - Include affected PyQt source anchors and React target areas.
+    - Call out parity tests and native bridge implications.
+  design:
+    - Keep protocol and serialization logic out of React components.
+    - Name the intended TypeScript pure modules, services, hooks, and components.
+    - Identify fake-device and real-device test gates separately.
+  tasks:
+    - Each implementation task must update docs/react-migration/migration-matrix.md and run the relevant validation.
+    - No task may finish with required behavior left in status ported without a documented test blocker.

@@ -1,0 +1,62 @@
+export type {
+  HidBridgeBackend,
+  HidBridgeConnection,
+  HidBridgeDeviceInfo,
+  HidCollectionInfo,
+  HidDeviceConnection,
+  HidDeviceFilter,
+  HidDeviceMetadata,
+  HidOpenOptions,
+  HidReceiveOptions,
+  HidService,
+  HidTransportKind
+} from "./hid";
+export {
+  adaptReportForWrite,
+  adaptReportFromRead,
+  classifyHidDevice,
+  createDummyHidMetadata,
+  createHidBridgeService,
+  DUMMY_KEYBOARD_PATH,
+  HidBridgeDeviceConnection,
+  HidBridgeService,
+  matchesAnyFilter,
+  matchesHidFilter,
+  normalizeHidMetadata,
+  VIAL_BOOTLOADER_SERIAL_MAGIC,
+  VIAL_KEYBOARD_SERIAL_MAGIC,
+  VIAL_HID_USAGE,
+  VIAL_HID_USAGE_PAGE
+} from "./hidBridge";
+export type {
+  DesktopNativeBridgeService,
+  FirmwareFlashPhase,
+  FirmwareFlashProgress,
+  FirmwareFlashProgressListener,
+  FirmwareFlashRequest,
+  FirmwareFlashResult,
+  MacroRecorderEvent,
+  MacroRecorderEventType,
+  MacroRecorderListener,
+  MacroRecorderSession,
+  NativeAppInfo,
+  NativeAppPlatform,
+  NativeBootloaderService,
+  NativeBridgeService,
+  NativeCacheService,
+  NativeDownloadRequest,
+  NativeDownloadResult,
+  NativeDownloadService,
+  NativeFirmwareService,
+  NativeFileDialogFilter,
+  NativeFileDialogService,
+  NativeFileSelection,
+  NativeFileSystemService,
+  NativeLifecycleService,
+  NativeMacroRecorderService,
+  NativeOpenFileDialogOptions,
+  NativeSaveFileDialogOptions,
+  NativeWindowGeometry
+} from "./native";
+export { createServiceProvider, withServices } from "./injection";
+export type { AppServices, ServiceProvider } from "./injection";
